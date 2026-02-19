@@ -1,0 +1,14 @@
+<suite name="MockServerSuite">
+ 
+  <test name="MockServerTest">
+ 
+    <classes>
+ 
+      <class name="demo.MockServerWireMockSeleniumTest"/>
+ 
+    </classes>
+ 
+  </test>
+ 
+</suite>
+ 
